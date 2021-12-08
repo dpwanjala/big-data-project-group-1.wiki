@@ -7,4 +7,6 @@ The 2020 outbreak of the novel coronavirus can be considered the most significan
 
 The first step in this analysis involved downloading stock indices price data and covid-19 cases data. This data can be found in a.data.raw project folder. This step was then followed by cleaning and tidying the data to ensure, for example, the correct structure and formatting for variable types. The cleaned data sets can be accessed from the b.data.clean project folder. We then carried out an exploratory data analysis to determine the most appropriate correlational statistical test to run on the available data sets. Once we had deduced the appropriate test, we performed this on the data and stored the resulting output in the output folder. We finally visualized these results and provide the main figures in the figures project folder.
 
-# summary of results
+# Analysis and summary of results
+
+# Conclusion
