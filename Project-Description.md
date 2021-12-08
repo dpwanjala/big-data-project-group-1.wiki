@@ -12,3 +12,6 @@ The first step in this analysis involved downloading stock indices price data an
 # Conclusion
 
 ### Appendix 1: Data sources
+
+### Appendix 2: R scripts
+A quick description of the different scripts available in this repository
